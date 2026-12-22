@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#9caaba"/><stop offset="1" stop-color="#354a60"/></linearGradient>
+<linearGradient id="paper"><stop stop-color="#000" stop-opacity=".25"/><stop offset=".12" stop-color="#fff" stop-opacity=".16"/><stop offset=".52" stop-color="#fff" stop-opacity=".04"/><stop offset=".86" stop-color="#000" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+<filter id="shadow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<pattern id="grain" width="5" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".55" fill="#fff" opacity=".15"/><circle cx="4" cy="5" r=".5" fill="#21150e" opacity=".14"/></pattern>
+<clipPath id="bag"><path d="M113 35 L245 35 L239 65 L250 249 Q249 258 237 260 L117 260 Q105 257 106 248 L116 67Z"/></clipPath>
+</defs>
+<ellipse cx="181" cy="264" rx="82" ry="10" fill="#24160e" opacity=".42" filter="url(#shadow)"/>
+<g clip-path="url(#bag)">
+<path fill="#354a60" d="M102 32H253V262H102Z"/>
+<path fill="#9caaba" d="M112 63H242L249 248Q178 256 108 248Z"/>
+<path fill="#354a60" d="M108 154 Q140 111 178 150 T249 141 L251 253H106Z"/>
+<g fill="none" stroke="#9caaba" stroke-width="1.4" opacity=".82"><path d="M103 166 Q139 114 178 155 T255 142"/><path d="M103 172 Q139 120 178 161 T255 148"/><path d="M103 178 Q139 126 178 167 T255 154"/><path d="M103 184 Q139 132 178 173 T255 160"/><path d="M103 190 Q139 138 178 179 T255 166"/><path d="M103 196 Q139 144 178 185 T255 172"/><path d="M103 202 Q139 150 178 191 T255 178"/><path d="M103 208 Q139 156 178 197 T255 184"/><path d="M103 214 Q139 162 178 203 T255 190"/><path d="M103 220 Q139 168 178 209 T255 196"/><path d="M103 226 Q139 174 178 215 T255 202"/><path d="M103 232 Q139 180 178 221 T255 208"/><path d="M103 238 Q139 186 178 227 T255 214"/></g>
+<path d="M123 74H233V134H123Z" fill="#f4e8d3" opacity=".95"/>
+<text x="178" y="88" text-anchor="middle" font-family="Georgia,serif" font-size="8" letter-spacing="2" fill="#354a60">SLOW BEAN</text>
+<path d="M140 94H216" stroke="#354a60" stroke-width=".6"/>
+<text x="178" y="110" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="14" fill="#354a60">MANDELING</text>
+<text x="178" y="123" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" letter-spacing="1.3" fill="#354a60">SINGLE ORIGIN</text>
+<path d="M102 32H253V262H102Z" fill="url(#paper)"/>
+<path d="M102 32H253V262H102Z" fill="url(#grain)"/>
+<path d="M111 39H246 M112 43H245 M113 47H244 M114 52H243 M112 247 Q180 251 249 247" stroke="#21130d" stroke-opacity=".22" fill="none"/>
+</g></svg>
