@@ -17,7 +17,7 @@ npm run api
 npm start
 ```
 
-Откройте http://localhost:3000. Данные доступны по адресу http://localhost:3001/products.
+Откройте http://localhost:3000. Данные доступны по адресу http://localhost:3003/products.
 
 ## Страницы
 
